@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Песни, музыка и видео на заказ — для людей и бизнеса</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --surface: #131d33;
+      --card: #182540;
+      --text: #f3f6fb;
+      --muted: #b6c2d9;
+      --accent: #e5b55b;
+      --border: rgba(255,255,255,0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .container { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+    header {
+      padding: 64px 0 48px;
+      background: radial-gradient(circle at top, #1d2f54 0%, var(--bg) 70%);
+      border-bottom: 1px solid var(--border);
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(229,181,91,0.16);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+    }
+    h1 { font-size: clamp(30px, 5vw, 48px); line-height: 1.15; margin: 16px 0; }
+    .lead { color: var(--muted); font-size: 18px; max-width: 720px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+    .btn {
+      display: inline-block;
+      padding: 14px 22px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      border: 1px solid transparent;
+    }
+    .btn-primary { background: var(--accent); color: #141820; }
+    .btn-ghost { border-color: var(--border); color: var(--text); }
+    section { padding: 56px 0; border-bottom: 1px solid var(--border); }
+    h2 { font-size: clamp(24px, 3.5vw, 34px); margin: 0 0 12px; }
+    .sub { color: var(--muted); margin: 0 0 28px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 18px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      color: var(--accent);
+      border: 1px solid rgba(229,181,91,0.4);
+      border-radius: 999px;
+      padding: 3px 10px;
+      margin-bottom: 10px;
+    }
+    .price { color: var(--accent); font-weight: 700; font-size: 18px; margin: 8px 0 12px; }
+    ul { margin: 0; padding-left: 18px; color: var(--muted); }
+    li { margin-bottom: 6px; }
+    .sample-link { color: var(--accent); text-decoration: none; font-weight: 600; }
+    details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 10px;
+    }
+    summary { cursor: pointer; font-weight: 600; }
+    details p { color: var(--muted); margin: 10px 0 0; }
+    form { display: grid; gap: 12px; max-width: 560px; }
+    input, select, textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font: inherit;
+    }
+    footer { padding: 32px 0; color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <span class="badge">Личные треки · Музыка для бизнеса · Видео и анимация</span>
+      <h1>Авторские песни, музыка и ролики — под ключ</h1>
+      <p class="lead">
+        Делаю именные поздравления и семейные треки, гимны и звук для брендов, агентств недвижимости и застройщиков, а также визуал под задачу.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#order">Заказать в ЛС / заявка</a>
+        <a class="btn btn-ghost" href="#skills">Что я умею</a>
+        <a class="btn btn-ghost" href="#samples">Примеры работ</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="skills">
+      <div class="container">
+        <h2>Мои услуги и чем я владею</h2>
+        <p class="sub">Сразу видно и личное направление, и коммерческий продакшн.</p>
+        <div class="grid-2">
+          <div class="card">
+            <span class="tag">Личное / B2C</span>
+            <h3>Именные треки и подарки</h3>
+            <ul>
+              <li>Слова по реальной истории человека, семьи или ребёнка</li>
+              <li>Подбор жанра, вокала и настроения под повод</li>
+              <li>Форматы для отправки в мессенджер и соцсети</li>
+              <li>Опционально: видео-открытка или мульт-фрагмент</li>
+            </ul>
+          </div>
+          <div class="card">
+            <span class="tag">Бизнес и недвижимость / B2B</span>
+            <h3>Музыка для брендов, застройщиков и риелторов</h3>
+            <ul>
+              <li>Гимны компаний, музыкальные темы для ЖК и агентств</li>
+              <li>Джинглы и треки для Reels, презентаций, выставок и видео-туров</li>
+              <li>Адаптация под хронометраж и монтаж (при необходимости — минус)</li>
+              <li>Визуальный продакшн: ролики, анимация, обложки</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="samples">
+      <div class="container">
+        <h2>Примеры работ</h2>
+        <p class="sub">Подставьте свои ссылки на аудио, видео-ролики или плеер.</p>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Личные треки и поздравления</h3>
+            <p class="sub">Дни рождения, юбилеи, Новый год, детские и семейные истории.</p>
+            <a class="sample-link" href="https://example.com/demo-gift">Ссылка на пример →</a>
+          </div>
+          <div class="card">
+            <h3>Бизнес, недвижимость и визуал</h3>
+            <p class="sub">Гимны, ролики для застройщиков, кафе, салонов и анимационные вставки.</p>
+            <a class="sample-link" href="https://example.com/demo-business">Ссылка на пример →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="container">
+        <h2>Форматы и ориентиры</h2>
+        <p class="sub">Точную сумму фиксируем после брифа (длительность, правки, права использования).</p>
+        <div class="grid-3">
+          <div class="card">
+            <h3>Личный трек</h3>
+            <div class="price">От … / по запросу</div>
+            <ul>
+              <li>Текст, музыка, вокал</li>
+              <li>Согласованное число правок</li>
+              <li>Готовый файл для подарка</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Бизнес и Reels</h3>
+            <div class="price">От … (под задачу)</div>
+            <ul>
+              <li>Джингл, тема бренда или ролика</li>
+              <li>Форматы под соцсети и рекламу</li>
+              <li>Обсуждение коммерческих прав</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Застройщики и спецпроекты</h3>
+            <div class="price">Индивидуальный расчёт</div>
+            <ul>
+              <li>Гимн ЖК, агентства или компании</li>
+              <li>Версии под видео-туры и монтаж</li>
+              <li>Пакет прав и дополнительных форматов</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Частые вопросы</h2>
+        <details>
+          <summary>Можно заказать и песню, и видео/анимацию к ней?</summary>
+          <p>Да — укажите в брифе нужный формат, и я соберу предложение под ваш бюджет и сроки.</p>
+        </details>
+        <details>
+          <summary>Как оформляются права для бизнеса и застройщиков?</summary>
+          <p>Зафиксируйте в переписке или договоре: площадки, регион, срок и нужные версии трека.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="order">
+      <div class="container">
+        <h2>Оставить заявку</h2>
+        <p class="sub">Или напишите напрямую в мессенджер с кратким описанием задачи.</p>
+        <form onsubmit="event.preventDefault(); alert('Заявка сформирована — подключите отправку в Telegram/форму.');">
+          <input type="text" placeholder="Имя или компания" required />
+          <input type="text" placeholder="Контакт (Telegram / WhatsApp / телефон)" required />
+          <select>
+            <option>Личный трек / поздравление</option>
+            <option>Песня или джингл для бизнеса</option>
+            <option>Гимн / музыка для застройщика или агентства</option>
+            <option>Музыка + видео / анимация</option>
+          </select>
+          <textarea rows="4" placeholder="Повод или задача, стиль, ссылки на примеры, сроки"></textarea>
+          <button class="btn btn-primary" type="submit">Отправить запрос</button>
+          <a class="btn btn-ghost" href="https://t.me/ВАШ_НИК" target="_blank" rel="noopener">Написать в Telegram</a>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">Политика конфиденциальности · Условия работы</div>
+  </footer>
+</body>
+</html>
